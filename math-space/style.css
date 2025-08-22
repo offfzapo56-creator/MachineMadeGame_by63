@@ -1,0 +1,129 @@
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  font-family: "Segoe UI", Arial, sans-serif;
+  text-align: center;
+  color: white;
+  background: #0e0f13;
+}
+
+/* พื้นหลังเริ่มเกม */
+#startScreen {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(-45deg, #1b2735, #2e2f45, #090a0f, #1c1f2b);
+  background-size: 400% 400%;
+  animation: gradientBG 10s ease infinite;
+}
+
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+#startScreen h1 {
+  font-size: 40px;
+  margin-bottom: 30px;
+}
+
+/* ปุ่มมินิมอล */
+.btn {
+  background: #fff;
+  color: #1c1c1c;
+  font-size: 20px;
+  font-weight: 500;
+  padding: 12px 28px;
+  margin: 8px;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.btn:hover {
+  background: #eaeaea;
+}
+
+.btn-circle {
+  background: #fff;
+  color: #1c1c1c;
+  font-size: 22px;
+  font-weight: bold;
+  padding: 12px;
+  margin: 5px;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.btn-circle:hover {
+  background: #eaeaea;
+}
+
+/* ส่วนเกม */
+#question {
+  font-size: 26px;
+  margin-top: 10px;
+}
+
+#score {
+  font-size: 20px;
+  margin: 5px;
+  color: #aaa;
+}
+
+#gameArea {
+  position: relative;
+  margin: 20px auto;
+  width: 600px;
+  height: 400px;
+  overflow: hidden;
+  border-radius: 15px;
+  border: 2px solid #444;
+  background: radial-gradient(circle at 50% 50%, #1b2735, #090a0f);
+}
+
+#ship {
+  position: absolute;
+  bottom: 10px;
+  left: 280px;
+  width: 60px;
+  transition: left 0.2s;
+  z-index: 10;
+}
+
+.rock, .obstacle {
+  position: absolute;
+  top: 0;
+  font-size: 30px;
+  text-align: center;
+}
+
+.obstacle img {
+  width: 40px;
+  height: 40px;
+}
+
+#controls {
+  margin: 15px;
+}
+
+.star {
+  position: absolute;
+  background: white;
+  border-radius: 50%;
+  animation: twinkle 2s infinite;
+}
+
+@keyframes twinkle {
+  0%, 100% { opacity: 0.3; }
+  50% { opacity: 1; }
+}

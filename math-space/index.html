@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>Machine Made Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- หน้าเริ่มเกม -->
+  <div id="startScreen">
+    <h1>Machine Made Game</h1>
+    <h3>🚀 ลิมิต 🚀</h3>
+    <h3></h3>
+    <h3></h3>
+    <button class="btn" id="startButton">เริ่มเกม</button>
+    <h3></h3>
+    <h3></h3>
+    <h3></h3>
+    <h3></h3>
+    
+    
+    
+    <h5>Cr.Phichai By.7ตัวโหล</h5>
+    <!--<button class="btn" id="toggleMusic">🔇 ปิด/เปิดเพลง</button>-->
+  </div>
+
+  <!-- หน้าเกม -->
+  <div id="gameScreen" style="display:none;">
+    <div id="question"></div>
+    <div id="score">คะแนน: 0</div>
+    <div id="gameArea">
+      <img id="ship" src="assets/ship.png" alt="จรวด">
+    </div>
+    <div id="controls">
+      <button class="btn-circle" onclick="moveShipLane('left')">⬅️</button>
+      <button class="btn-circle" onclick="moveShipLane('right')">➡️</button>
+    </div>
+  </div>
+
+  <!-- เพลงพื้นหลัง -->
+  <audio id="backgroundMusic" loop>
+    <source src="assets/space_music.mp3" type="audio/mp3">
+  </audio>
+
+  <script src="game.js"></script>
+</body>
+</html>
